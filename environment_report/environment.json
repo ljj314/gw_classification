@@ -1,0 +1,62 @@
+{
+  "collected_at": "2026-12-29 15:57:52",
+  "hardware": {
+    "hostname": "node01",
+    "os": "Linux-4.18.0-348.el8.x86_64-x86_64-with-glibc2.28",
+    "system": "Linux",
+    "kernel_release": "4.18.0-348.el8.x86_64",
+    "machine": "x86_64",
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz",
+    "cpu_logical_cores": 64,
+    "cpu_physical_cores": 32,
+    "ram_total_gb": 251.3,
+    "disk_total_gb": 44530.3
+  },
+  "python": {
+    "version": "3.9.23 (main, Jun  5 2025, 13:40:20)  [GCC 11.2.0]",
+    "implementation": "CPython",
+    "executable": "/home/liujuanjuan/.conda/envs/torch39/bin/python",
+    "conda_env": "torch39"
+  },
+  "torch": {
+    "installed": true,
+    "version": "2.5.1",
+    "cuda_available": true,
+    "torch_cuda_version": "12.1",
+    "cudnn_version": 90100,
+    "num_threads": 64,
+    "matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "devices": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3080 Ti",
+        "compute_capability": "8.6",
+        "total_memory_gb": 11.64
+      }
+    ]
+  },
+  "packages": {
+    "torch": "2.5.1",
+    "torchvision": "0.20.1",
+    "timm": "1.0.19",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1",
+    "matplotlib": "3.9.2",
+    "seaborn": "0.13.2",
+    "Pillow": "11.3.0",
+    "gwpy": "3.0.13",
+    "h5py": "3.14.0",
+    "xgboost": "2.1.4",
+    "lightgbm": null,
+    "catboost": null,
+    "pytorch-tabular": "1.1.1",
+    "tqdm": "4.67.1",
+    "joblib": "1.5.2",
+    "pyarrow": null,
+    "openpyxl": null
+  },
+  "nvidia_smi": "Tue Dec 29 15:57:54 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 570.172.08             Driver Version: 570.172.08     CUDA Version: 12.8     |\n|-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  NVIDIA GeForce RTX 3080 Ti     Off |   00000000:B1:00.0 Off |                  N/A |\n| 38%   35C    P8             15W /  350W |      18MiB /  12288MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n                                                                                         \n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|    0   N/A  N/A          797771      G   /usr/libexec/Xorg                         4MiB |\n+-----------------------------------------------------------------------------------------+"
+}

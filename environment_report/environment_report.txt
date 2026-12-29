@@ -1,0 +1,72 @@
+======================================================================
+实验环境报告  Experimental Environment Report
+采集时间: 2026-12-29 15:57:52
+======================================================================
+
+[1] 硬件环境
+  主机名             : node01
+  操作系统            : Linux-4.18.0-348.el8.x86_64-x86_64-with-glibc2.28
+  内核版本            : 4.18.0-348.el8.x86_64
+  架构              : x86_64
+  CPU 型号          : Intel(R) Xeon(R) Platinum 8375C CPU @ 2.90GHz
+  CPU 逻辑核心数       : 64
+  CPU 物理核心数       : 32
+  内存 (GB)         : 251.3
+  磁盘总量 (GB)       : 44530.3
+
+[2] GPU / CUDA
+  ---- nvidia-smi ----
+  Tue Dec 29 15:57:54 2026       
+  +-----------------------------------------------------------------------------------------+
+  | NVIDIA-SMI 570.172.08             Driver Version: 570.172.08     CUDA Version: 12.8     |
+  |-----------------------------------------+------------------------+----------------------+
+  | GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+  | Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+  |                                         |                        |               MIG M. |
+  |=========================================+========================+======================|
+  |   0  NVIDIA GeForce RTX 3080 Ti     Off |   00000000:B1:00.0 Off |                  N/A |
+  | 38%   35C    P8             15W /  350W |      18MiB /  12288MiB |      0%      Default |
+  |                                         |                        |                  N/A |
+  +-----------------------------------------+------------------------+----------------------+
+                                                                                           
+  +-----------------------------------------------------------------------------------------+
+  | Processes:                                                                              |
+  |  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+  |        ID   ID                                                               Usage      |
+  |=========================================================================================|
+  |    0   N/A  N/A          797771      G   /usr/libexec/Xorg                         4MiB |
+  +-----------------------------------------------------------------------------------------+
+  torch: CUDA 可用
+  PyTorch CUDA 编译版本: 12.1
+  cuDNN 版本: 90100
+  GPU0: NVIDIA GeForce RTX 3080 Ti | 显存 11.64 GB | 算力 sm_86
+
+[3] 软件版本
+  Python: 3.9.23 (main, Jun  5 2025, 13:40:20)  [GCC 11.2.0]
+  解释器: /home/liujuanjuan/.conda/envs/torch39/bin/python
+  Conda 环境: torch39
+  主要依赖包:
+    torch             : 2.5.1
+    torchvision       : 0.20.1
+    timm              : 1.0.19
+    numpy             : 1.26.4
+    scipy             : 1.13.1
+    pandas            : 2.2.3
+    scikit-learn      : 1.6.1
+    matplotlib        : 3.9.2
+    seaborn           : 0.13.2
+    Pillow            : 11.3.0
+    gwpy              : 3.0.13
+    h5py              : 3.14.0
+    xgboost           : 2.1.4
+    lightgbm          : 未安装
+    catboost          : 未安装
+    pytorch-tabular   : 1.1.1
+    tqdm              : 4.67.1
+    joblib            : 1.5.2
+    pyarrow           : 未安装
+    openpyxl          : 未安装
+    torch.num_threads     : 64
+    TF32 (matmul/cudnn)   : False / True
+
+附: 完整 pip 列表见 pip_freeze.txt；结构化数据见 environment.json
